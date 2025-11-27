@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone - About</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="main.css"> </head>
+<body>
+    <nav>
+        <ul>
+            <li class="brand"><img src="image.png" alt="Spotify">Spotify</li>
+            
+            <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+            
+            <li class="nav-item"><a href="about.html" class="nav-link active">About</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="about-content">
+            <h1>About This Spotify Clone Project</h1>
+            <p>Welcome to this front-end clone of the Spotify web player interface. This project was created primarily using **HTML and CSS** to replicate the dark, sleek, and intuitive **User Interface (UI)** of the popular music streaming service.</p>
+
+            <h3>Key Features Demonstrated:</h3>
+            <ul>
+                <li>**Responsive Navigation:** A fixed top navigation bar with brand logo and page links.</li>
+                <li>**Consistent Player Bar:** A persistent bottom bar featuring playback controls, a progress bar, and song information.</li>
+                <li>**Modern Design:** Utilization of a dark color palette, rounded corners, and custom-styled elements to achieve a professional, Spotify-like aesthetic.</li>
+            </ul>
+
+            <p>While this project focuses on the visual presentation (front-end), the interactive song playback and progress tracking logic is handled by the **`main.js`** file.</p>
+            
+            <p>Go back to the **Home** page to view the main song list and use the player controls!</p>
+        </div>
+    </div>
+    
+    <div class="bottom">
+        <input type="range" name="range" id="myProgressBar" value='0' min="0" max="100">
+        <div class="icon">
+            <i class="fas fa-2x fa-step-backward" id="previous"></i>
+            <i class="far fa-2x fa-play-circle" id="masterPlay"></i>
+            <i class="fas fa-2x fa-step-forward" id="next"></i>
+        </div>
+        <div class="songInfo">
+            <img src="playing.gif" alt="" width="40px" id="gif"><span id="masterSongName"></span>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
